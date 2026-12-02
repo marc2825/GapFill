@@ -13,6 +13,9 @@ test('initial HTML exposes consistent search and sharing metadata', () => {
   const description = html.match(/<meta name="description" content="([^"]+)"/)?.[1]
   assert.ok(title?.includes('GapFill') && title.includes('Anime Coloring'))
   assert.ok(description?.includes('unpainted regions'))
+  assert.ok(title?.includes('塗り残し解消ツール'))
+  assert.ok(description?.includes('アニメ・イラストの塗り残しを自動検出'))
+  assert.ok(description?.includes('彩色支援ツール'))
   assert.ok(html.includes(`<link rel="canonical" href="${canonical}"`))
   assert.ok(html.includes(`<meta property="og:url" content="${canonical}"`))
   assert.ok(html.includes(`<meta property="og:title" content="${title}"`))
