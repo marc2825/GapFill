@@ -7,7 +7,65 @@
     <title>[CHI '26] GapFill; 塗り残し解消ツール (Project Page)</title>
     <meta name="description" content="[CHI '26] GapFill はプロのアニメ彩色担当者が直面する, 小さな「塗り残し」への対処を支援するために設計された専用ツールです; [No Pixel Left Behind: Filling Gaps in Anime Colorization]; [GapFill: アニメ調彩色における塗り残しの解消を支援するツール];Animation production workflows often involve digital colorization of line art, where small unpainted regions (“gaps”) frequently occur and remain an underexplored challenge. We conducted a formative study in modern Japanese animation (anime) pipelines and found that while the paint bucket tool is widely used for base coloring, tiny enclosed areas are frequently overlooked, resulting in time-consuming manual detection and filling with Clip Studio Paint's tools. We introduce GapFill, a tool grounded in professional practices that reduces the effort of gap detection, zooming, and color selection. Our deep-learning method suggests appropriate fill colors by referencing surrounding regions, leveraging the flat-color nature of anime-style images.">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    
+    <link rel="canonical" href="https://marc2825.github.io/GapFill/">
+
+    <!-- Link previews (Open Graph / X) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="GapFill">
+    <meta property="og:url" content="https://marc2825.github.io/GapFill/">
+    <meta property="og:title" content="[CHI '26] GapFill; 塗り残し解消ツール (Project Page)">
+    <meta property="og:description" content="GapFill is a specialized tool designed to assist professional anime colorists in addressing small, unpainted areas. GapFill はプロのアニメ彩色担当者が直面する, 小さな「塗り残し」への対処を支援するために設計された専用ツールです.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Paper metadata for Google Scholar -->
+    <meta name="citation_title" content="No Pixel Left Behind: Filling Gaps in Anime Colorization">
+    <meta name="citation_author" content="Kono, Masahiro">
+    <meta name="citation_author" content="Maejima, Akinobu">
+    <meta name="citation_author" content="Koyama, Yuki">
+    <meta name="citation_author" content="Sechayk, Yotam">
+    <meta name="citation_author" content="Igarashi, Takeo">
+    <meta name="citation_publication_date" content="2026">
+    <meta name="citation_conference_title" content="Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems">
+    <meta name="citation_publisher" content="Association for Computing Machinery">
+    <meta name="citation_doi" content="10.1145/3772318.3790968">
+    <meta name="citation_pdf_url" content="https://marc2825.github.io/GapFill/assets/GapFill_CHI.pdf">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ScholarlyArticle",
+                "headline": "No Pixel Left Behind: Filling Gaps in Anime Colorization",
+                "alternativeHeadline": "GapFill: アニメ調彩色における塗り残し解消支援ツール",
+                "author": [
+                    { "@type": "Person", "name": "Masahiro Kono" },
+                    { "@type": "Person", "name": "Akinobu Maejima" },
+                    { "@type": "Person", "name": "Yuki Koyama" },
+                    { "@type": "Person", "name": "Yotam Sechayk" },
+                    { "@type": "Person", "name": "Takeo Igarashi" }
+                ],
+                "datePublished": "2026",
+                "isPartOf": { "@type": "CreativeWork", "name": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems" },
+                "publisher": { "@type": "Organization", "name": "Association for Computing Machinery" },
+                "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "10.1145/3772318.3790968" },
+                "sameAs": "https://doi.org/10.1145/3772318.3790968",
+                "url": "https://marc2825.github.io/GapFill/",
+                "keywords": ["anime colorization", "gap filling", "deep learning", "human-computer interaction"]
+            },
+            {
+                "@type": "SoftwareSourceCode",
+                "name": "GapFill",
+                "codeRepository": "https://github.com/marc2825/GapFill",
+                "url": "https://marc2825.github.io/GapFill/",
+                "license": "https://opensource.org/licenses/MIT"
+            }
+        ]
+    }
+    </script>
+
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
@@ -102,7 +160,7 @@
                 </p>
                 <div class="grid-2 reveal-part">
                     <div class="grid-item">
-                        <img src="images/Colorization_PaintBucket.gif" alt="Colorization using the paint bucket">
+                        <img loading="lazy" decoding="async" src="images/Colorization_PaintBucket.gif" alt="Colorization using the paint bucket">
                         <p>
                             <span class="en-text">Manual colorization of line art using the Paint Bucket tool. </span>
                             <span class="jp-text">線画をバケツツールによって彩色している様子. </span>
@@ -110,7 +168,7 @@
                     </div>
 
                     <div class="grid-item">
-                        <img src="images/Gap_Example.png" alt="Gap Example">
+                        <img loading="lazy" decoding="async" src="images/Gap_Example.png" alt="Gap Example">
                         <p>
                             <span class="en-text">Small enclosed areas often remain unpainted (“gaps”) due to unintended line intersections especially at sharp corners.</span>
                             <span class="jp-text">小さな閉領域は, 特に鋭角部における意図しない線分の交差によって, 「塗り残し」として残ることが多い. </span>
@@ -124,21 +182,21 @@
                     (参考: <a href="https://tips.clip-studio.com/en-us/articles/591" target="_blank">https://tips.clip-studio.com/en-us/articles/591</a>)</p>
                 <div class="grid-3">
                     <div class="grid-item">
-                        <img src="images/BlackLightMethod.gif" alt="Black Light Method">
+                        <img loading="lazy" decoding="async" src="images/BlackLightMethod.gif" alt="Black Light Method">
                         <p>
                             <span class="en-text">(a) <strong>Black Light Method</strong>: Temporarily replace all colors with black in a single click, making gaps appear as white dots for easy detection. </span>
                             <span class="jp-text">(a) <strong>ブラックライト法</strong>: 全ての塗りをワンクリックで一時的に黒に置換することで, 塗り残しを白い点として可視化し, 検出しやすくする. </span>
                         </p>
                     </div>
                     <div class="grid-item">
-                        <img src="images/LeftoverPen.gif" alt="Leftover Pen">
+                        <img loading="lazy" decoding="async" src="images/LeftoverPen.gif" alt="Leftover Pen">
                         <p>
                             <span class="en-text">(b) <strong>Leftover Pen</strong>: Fill all enclosed areas along the stroke with the specified color.</span>
                             <span class="jp-text">(b) <strong>すきま塗りペン</strong>: ストローク中に存在する全ての閉領域を, 指定色で塗りつぶす.</span>
                         </p>
                     </div>
                     <div class="grid-item">
-                        <img src="images/EncloseandFill.gif" alt="Enclose And Fill">
+                        <img loading="lazy" decoding="async" src="images/EncloseandFill.gif" alt="Enclose And Fill">
                         <p>
                             <span class="en-text">(c) <strong>Enclose and Fill</strong>: Fill all gaps within the enclosed area using a lasso-like tool.</span>
                             <span class="jp-text">(c) <strong>囲って塗るツール</strong>: なげなわツールで囲まれた領域に含まれる全ての閉領域を, 指定色で塗りつぶす.</span>
@@ -166,7 +224,7 @@
             <div class="grid-2 align-top">
                 <div class="grid-item">
                     <div class="media-box">
-                        <img src="images/GapDetection_Highlight.gif" alt="Unpainted Gap Detector with Circular Highlights; Automatic Color Suggestion for Filling Unpainted Gaps">
+                        <img loading="lazy" decoding="async" src="images/GapDetection_Highlight.gif" alt="Unpainted Gap Detector with Circular Highlights; Automatic Color Suggestion for Filling Unpainted Gaps">
                     </div>
                     <p>
                         <span class="en-text"><strong>Gap Detector with Circular Highlights and Automatic Color Suggestion</strong>: GapFill automatically detects and highlights small unpainted enclosed regions to reduce the manual effort required for gap detection. It also temporarily overlays each detected gap with a predicted fill color to reduce the manual effort of color selection.</span>
@@ -175,7 +233,7 @@
                 </div>
                 <div class="grid-item">
                     <div class="media-box">
-                        <img src="images/Popup_Magnification.gif" alt="Hover-Activated Pop-up Magnification for Quick Inspection">
+                        <img loading="lazy" decoding="async" src="images/Popup_Magnification.gif" alt="Hover-Activated Pop-up Magnification for Quick Inspection">
                     </div>
                     <p>
                         <span class="en-text"><strong>Hover-Activated Pop-up Magnification</strong>: GapFill provides a hover-triggered localized magnification around each detected gap within the highlight, reducing the need for manual zooming during quick inspection.</span>
@@ -185,14 +243,14 @@
             </div>
             <div class="grid-2">
                 <div class="grid-item">
-                    <img src="images/InCircle_ColorPick.gif" alt="In-Circle Color-pick for Correcting AI Suggested Colors">
+                    <img loading="lazy" decoding="async" src="images/InCircle_ColorPick.gif" alt="In-Circle Color-pick for Correcting AI Suggested Colors">
                     <p>
                         <span class="en-text"><strong>In-Circle Color-pick for Correcting Colors</strong>: GapFill provides manual correction of AI-suggested fill colors through a familiar color-picker interaction within the highlight, allowing users to efficiently resolve few mispredicted gaps without manual zooming.</span>
                         <span class="jp-text"><strong>予測色の手動修正のための円内カラーピッカー</strong>: カーソルが強調表示内にある状態での, 馴染み深いカラーピッカー操作を通じてAIの提案色を手動で修正でき, 拡大操作を行うことなく少数の誤予測が解消される.</span>
                     </p>
                 </div>
                 <div class="grid-item">
-                    <img src="images/SweeptoApply.gif" alt="Out-Circle Sweep-to-Apply and Apply-All Button">
+                    <img loading="lazy" decoding="async" src="images/SweeptoApply.gif" alt="Out-Circle Sweep-to-Apply and Apply-All Button">
                     <p>
                         <span class="en-text"><strong>Out-Circle Sweep-to-Apply and Apply-All Button</strong>: GapFill supports batch application of AI-suggested colors via a familiar brush-like interaction when the cursor is outside the highlight, enabling efficient filling of multiple gaps.</span>
                         <span class="jp-text"><strong>予測色の一括適用のためのスイープ操作</strong>: カーソルが強調表示外にある状態での, 馴染み深いブラシ操作を通じてAIの提案色を一括適用でき, 複数の塗り残しが効率的に解消される.</span>
@@ -205,8 +263,8 @@
             <div class="grid-2 align-center">
                 <div class="grid-item">
                     <div class="media-box">
-                        <img class="en-img" src="images/ColorPrediction.png" alt="Color Prediction via Region Correspondence (EN)">
-                        <img class="jp-img" src="images/ColorPrediction_jp.png" alt="Color Prediction via Region Correspondence (JP)">
+                        <img loading="lazy" decoding="async" class="en-img" src="images/ColorPrediction.png" alt="Color Prediction via Region Correspondence (EN)">
+                        <img loading="lazy" decoding="async" class="jp-img" src="images/ColorPrediction_jp.png" alt="Color Prediction via Region Correspondence (JP)">
                     </div>
                     <p>
                         <span class="en-text">We use an indirect color prediction approach that <strong>learns correspondences between regions</strong> rather than predicting colors directly. By leveraging the flat-color characteristics of anime-style images and the color-independent nature of unpainted gaps, our U-Net-based model predicts which surrounding large region shares the same color as the target gap and robustly suggests an appropriate fill color.</span>
@@ -215,7 +273,7 @@
                 </div>
                 <div class="grid-item">
                     <div class="media-box">
-                        <img src="images/Training.png" alt="Creating Synthetic Training Dataset">
+                        <img loading="lazy" decoding="async" src="images/Training.png" alt="Creating Synthetic Training Dataset">
                     </div>
                     <p>
                         <span class="en-text">We create a synthetic training dataset by extracting line art, segmenting it into enclosed regions, and treating small regions below a pixel threshold as <strong>potential unpainted gaps</strong>. Using local image patches centered on these regions, the model is trained to associate each gap with the nearest large same-color region.</span>
